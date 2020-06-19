@@ -3,22 +3,22 @@ Below is list of all macros made either by me, or by community, that work, inter
 ### Open Quest Log
 _type: script_
 ```js
-game.questlog.render(true);
+QuestLog.render(true);
 ```
 
 ### Toggle Quest Log
 _type: script_
 ```js
-if (game.questlog.rendered)
-  game.questlog.close();
+if (QuestLog.rendered)
+  QuestLog.close();
 else 
-  game.questlog.render(true);
+  QuestLog.render(true);
 ```
 
 
 ### Open Quest Details
 _type: script_
 ```js
-game.quests.open(questId);
+Quests.open(questId);
 ```
 Alternatively you can simply **_drag&drop quest_** from Quest Log to your Hotbar to automatically create a macro with proper Quest ID
