@@ -5,6 +5,17 @@ _type: script_
 ```js
 game.questlog.render(true);
 ```
+
+### Toggle Quest Log
+_type: script_
+```js
+if (game.questlog.rendered)
+  game.questlog.close();
+else 
+  game.questlog.render(true);
+```
+
+
 ### Open Quest Details
 _type: script_
 ```js
