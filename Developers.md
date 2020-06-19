@@ -59,7 +59,10 @@ let quest = Quests.create({
 ```
 
 ### `reward.create(data)`
-Programmatically creates new Reward and returns it's instance.
+Programmatically creates new Reward and returns it's instance.  
+Supported types: `Item`, `Abstract`.  
+`Item` requires valid `ItemData` under risk of breaking when trying to apply Reward to an Actor.  
+`Abstract` requires exactly two `data` properties: `{ name: '', img: '' }`, where `img` should be valid path.
 ```js
 let item = game.items.get("a5dhZpWjcVci8HbX");
 let itemData = duplicate(item);
