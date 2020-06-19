@@ -37,4 +37,4 @@ As a Game Master, you have `Quest Management` tab available. At this moment ther
 As a GM you can on Quest Log quickly see if a Quest is Personal, if it has little person icon:   
 ![](https://i.imgur.com/qPbkgLK.png)
 
-Once Quest is marked as Personal, for assigned players it follows standard rules of states and visibility.
+Once Quest is marked as Personal, it follows standard rules of states and visibility for assigned players.
