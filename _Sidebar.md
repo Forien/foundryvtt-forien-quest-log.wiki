@@ -13,5 +13,8 @@
   * [Open Quest Log](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#open-quest-log)
   * [Toggle Quest Log](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#toggle-quest-log)
   * [Open Quest Details](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#open-quest-details)
+* [Support Development](https://github.com/Forien/foundryvtt-forien-quest-log#support)
+* [Bugs & Suggestions](https://github.com/Forien/foundryvtt-forien-quest-log/issues)
 * Developers
   * Quests Api
+* [Contact](https://github.com/Forien/foundryvtt-forien-quest-log#contact)
