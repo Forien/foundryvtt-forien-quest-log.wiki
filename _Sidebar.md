@@ -15,6 +15,6 @@
   * [Open Quest Details](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#open-quest-details)
 * [Support Development](https://github.com/Forien/foundryvtt-forien-quest-log#support)
 * [Bugs & Suggestions](https://github.com/Forien/foundryvtt-forien-quest-log/issues)
-* Developers
-  * Quests Api
+* [Developers](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Developers)
+  * [Quests Api](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Developers#quest-api)
 * [Contact](https://github.com/Forien/foundryvtt-forien-quest-log#contact)
