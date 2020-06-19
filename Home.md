@@ -31,7 +31,9 @@ You can sort quests in Quest Log by clicking on column headers for **Quest Giver
 
 
 ## Creating a Quest
-To create a new quest, simply press a **Add new Quest** button on the bottom of Quest Log. Creating a quest is limited to defining **quest title**, **description**, **GM notes** and any number of **tasks**. You can also assign any Actor as a **quest giver**, either by typing in exact name, ID, or dragging Actor onto proper spot. 
+To create a new quest, simply press a **Add new Quest** button on the bottom of Quest Log.  
+Creating a quest is limited to defining **quest title**, **description**, **GM notes** and any number of **tasks**. You can also assign any Actor as a **quest giver**, either by typing in exact name, ID, or dragging Actor onto proper spot.  
+
 ![](https://i.gyazo.com/3b92ceb7823301d1f3c43b18191b5ac5.gif)
 
 
