@@ -1,7 +1,8 @@
 Welcome to the _**Forien's Quest Log**_ wiki!
 
 **Author**: Forien  
-**Discord**: Forien#2130
+**Discord**: Forien#2130  
+**Wiki updated for**: v0.3.0
 
 For compatibility, requirements, supported systems and languages, consult the `README.md` file in [Module's repository](https://github.com/Forien/foundryvtt-forien-quest-log)
 
