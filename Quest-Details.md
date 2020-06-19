@@ -27,3 +27,14 @@ In **Description**, **GM Notes** and **Tasks** you can link other entities. Simp
 @Actor[OrXpRUXpAN06t50O]{Mysterious Man}
 @Actor[Vash]{Nameless Knight}
 ```
+
+## Personal Quests
+As a Game Master, you have `Quest Management` tab available. At this moment there is only one thing you can manage there, and that is **Personal Quests**.
+
+* If **Personal Quest** checkbox is on, then you can check which players you want to see the quest. Only them and Game Masters will see the quest. 
+* If **Personal Quest** checkbox is toggled off, then quest is made public again, but to prevent accidental leak of information, it's moved to the Hidden tab. 
+
+As a GM you can on Quest Log quickly see if a Quest is Personal, if it has little person icon:   
+![](https://i.imgur.com/qPbkgLK.png)
+
+Once Quest is marked as Personal, for assigned players it follows standard rules of states and visibility.
