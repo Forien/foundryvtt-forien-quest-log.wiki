@@ -37,4 +37,4 @@ To create a new quest, simply press a **Add new Quest** button on the bottom of 
 
 ***
 
-#### Read more on page about [Quest Details](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Quest-Details)
+### Read more on page about [Quest Details](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Quest-Details)
