@@ -26,12 +26,15 @@ The **Hidden** tab contains all quests that are marked as 👁 _hidden_. Players
 #### 5. Available (_hidden_)
 The **Available** tab is an optional tab that can be turned on in Module's Settings. Although Quests still count as _hidden_, players will see quests in this tab. Quests can be 👁 _shown_ only from **Hidden** tab. Quests in this tab can be _activated_ or _hidden_. 
 
+## Sorting
+You can sort quests in Quest Log by clicking on column headers for **Quest Giver**, **Title** and **Tasks**
+
 
 ## Creating a Quest
-Creating a quest is limited to defining **quest title**, **description**, **GM notes** and any number of **tasks**. You can also assign any Actor as a **quest giver**, either by typing in exact name, ID, or dragging Actor onto proper spot. 
+To create a new quest, simply press a **Add new Quest** button on the bottom of Quest Log. Creating a quest is limited to defining **quest title**, **description**, **GM notes** and any number of **tasks**. You can also assign any Actor as a **quest giver**, either by typing in exact name, ID, or dragging Actor onto proper spot. 
 ![](https://i.gyazo.com/3b92ceb7823301d1f3c43b18191b5ac5.gif)
 
 
 ***
 
-#### Read more on page about [Quest Log](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Quest-Log)
+#### Read more on page about [Quest Details](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Quest-Details)
