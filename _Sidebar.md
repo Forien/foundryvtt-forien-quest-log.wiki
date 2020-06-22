@@ -16,5 +16,5 @@
 * [Support Development](https://github.com/Forien/foundryvtt-forien-quest-log#support)
 * [Bugs & Suggestions](https://github.com/Forien/foundryvtt-forien-quest-log/issues)
 * [Developers](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Developers)
-  * [Quests Api](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Developers#quest-api)
+  * [Quests Api](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Developers#quests-api)
 * [Contact](https://github.com/Forien/foundryvtt-forien-quest-log#contact)
