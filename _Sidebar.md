@@ -10,6 +10,7 @@
   * [Linking Entities](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Quest-Details#linking-entities)
   * [Personal Quests](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Quest-Details#personal-quests)
 * [Macros](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros)
+  * [Open Quest Log](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#link-quest)
   * [Open Quest Log](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#open-quest-log)
   * [Toggle Quest Log](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#toggle-quest-log)
   * [Open Quest Details](https://github.com/Forien/foundryvtt-forien-quest-log/wiki/Macros#open-quest-details)
